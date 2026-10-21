@@ -226,6 +226,7 @@
                         <a href="#possibilities"><small>02</small> Возможности</a>
                         <a href="#lesson-journey"><small>03</small> Как это работает</a>
                         <a href="#student-space"><small>04</small> Для ученика</a>
+                        <a :href="legalUrl"><small>05</small> Правовая информация</a>
                         <!-- <a href="#start"><small>05</small> Что дальше</a> -->
                     </nav>
                 </div>
@@ -280,6 +281,7 @@
     import ValueCalculator from '~/components/ValueCalculator.vue';
 
     const { appUrl, demoUrl } = useRuntimeConfig().public;
+    const legalUrl = new URL('/legal', appUrl).toString();
     const currentYear = new Date().getFullYear();
     const isScrolled = ref(false);
     const isMobileMenuOpen = ref(false);
