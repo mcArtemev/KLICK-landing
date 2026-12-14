@@ -208,15 +208,15 @@
                         <div class="showcase-toolbar"><b>Пакет занятий</b><span>Павел Петров</span><em>Записать оплату</em></div>
                         <div class="showcase-tuition-summary">
                             <span class="is-due"><small>К оплате</small><b>1 500 ₽</b><em>Текущая задолженность</em></span>
-                            <span class="is-advance"><small>Аванс</small><b>3 000 ₽</b><em>Можно зачесть в оплату</em></span>
-                            <span><small>Доступно занятий</small><b>4</b><em>Не проведено и не запланировано</em></span>
+                            <span class="is-advance"><small>Аванс</small><b>3 000 ₽</b><em>Записанный аванс</em></span>
+                            <span><small>Доступно занятий</small><b>2</b><em>Не проведено и не запланировано</em></span>
                         </div>
                         <div class="showcase-package">
                             <span><small>Осталось занятий</small><b>4 из 16</b></span>
                             <div><i></i><i></i><i></i></div>
                             <em>12 проведено · 2 запланировано · 2 свободно</em>
                         </div>
-                        <div class="showcase-payment"><span><IconArrowDownLeft :size="17" /><b>Оплата пакета</b></span><small>12 сентября, 14:30</small><strong>+ 16 000 ₽</strong></div>
+                        <div class="showcase-payment"><span><IconArrowDownLeft :size="17" /><b>Запись об оплате</b></span><small>12 сентября, 14:30</small><strong>+ 16 000 ₽</strong></div>
                         <div class="showcase-payment"><span><IconCalendarCheck :size="17" /><b>Проведено занятие</b></span><small>11 сентября, 12:30</small><strong>− 1 занятие</strong></div>
                     </div>
 
@@ -358,9 +358,9 @@
             text        : 'Расписание со всем контекстом',
             icon        : IconCalendarDays,
             kicker      : 'Календарь, который знает контекст',
-            heading     : 'Расписание связано с учениками и оплатами',
+            heading     : 'Расписание занятий с учениками',
             description : 'Уроки, переносы, статусы и быстрый переход к ученику — без ручной сверки расписания.',
-            points      : ['Переносы с проверкой свободного времени', 'Переход к ученику, оплате и условиям урока'],
+            points      : ['Переносы с проверкой свободного времени', 'Ученик и условия занятия'],
             windowTitle : 'Календарь · неделя'
         },
         {
@@ -421,12 +421,12 @@
         {
             id          : 'payments',
             title       : 'Оплаты',
-            text        : 'От счёта до выплаты',
+            text        : 'Записи об оплатах',
             icon        : IconWalletCards,
-            kicker      : 'Финансы без ручных операций',
-            heading     : 'Весь путь оплаты связан с занятиями',
-            description : 'Принимайте оплату, автоматически выставляйте счета и рассчитывайте начисления по занятиям и пакетам.',
-            points      : ['Эквайринг и автоматические счета', 'Пакеты, оплаты и история списаний', 'Начисления преподавателям и отчётность'],
+            kicker      : 'Учёт оплат',
+            heading     : 'История оплат ученика',
+            description : 'Получив деньги вне Klick, внесите сумму и дату в профиль ученика. Платформа не проводит платежи.',
+            points      : ['Запись полученной оплаты', 'Пакеты занятий', 'История операций'],
             windowTitle : 'Пакет занятий'
         },
         {
@@ -436,7 +436,7 @@
             icon        : IconBell,
             kicker      : 'Всё важное рядом',
             heading     : 'Изменения не проходят незаметно',
-            description : 'Переносы, новые работы, комментарии и оплаты собираются в понятную ленту уведомлений.',
+            description : 'Переносы, новые работы и комментарии собираются в понятную ленту уведомлений.',
             points      : ['Один центр уведомлений', 'Переход сразу к нужному действию', 'Отдельный кабинет ученика'],
             windowTitle : 'Центр уведомлений'
         },
@@ -502,7 +502,7 @@
         { id : 'organize', marker : '01', title : 'Организация', subtitle : 'Расписание и ученики', items : ['calendar', 'student-profile', 'notifications'] },
         { id : 'teach', marker : '02', title : 'Обучение', subtitle : 'Планы и материалы', items : ['learning-plan', 'materials', 'whiteboard'] },
         { id : 'practice', marker : '03', title : 'Практика', subtitle : 'Задания и проверка', items : ['homework', 'homework-review', 'tests', 'test-builder'] },
-        { id : 'connect', marker : '04', title : 'Общение и финансы', subtitle : 'Урок и оплата', items : ['video-calls', 'messenger', 'payments'] }
+        { id : 'connect', marker : '04', title : 'Общение и учёт', subtitle : 'Урок и учёт оплат', items : ['video-calls', 'messenger', 'payments'] }
     ] as const;
     const activeGroup = ref<(typeof capabilityGroups)[number]['id']>('organize');
     const activeGroupData = computed(() => capabilityGroups.find(group => group.id === activeGroup.value) ?? capabilityGroups[0]);

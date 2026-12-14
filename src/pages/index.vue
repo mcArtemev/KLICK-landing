@@ -10,11 +10,11 @@
                     <a href="#lesson-journey">Как это работает</a>
                     <a href="#student-space">Для ученика</a>
                     <!-- <a href="#start">Что дальше</a> -->
-                    <a :href="demoUrl">Демо</a>
+                    <a :href="legalUrl">Правовая информация</a>
                 </nav>
 
-                <a class="button button--small button--dark" :href="appUrl">
-                    Открыть Klick
+                <a class="button button--small button--dark" :href="registrationUrl">
+                    Регистрация
                     <IconArrowUpRight :size="16" />
                 </a>
 
@@ -41,7 +41,7 @@
                     <a href="#possibilities" @click="closeMobileMenu"><span>02</span>Возможности</a>
                     <a href="#lesson-journey" @click="closeMobileMenu"><span>03</span>Как это работает</a>
                     <a href="#student-space" @click="closeMobileMenu"><span>04</span>Для ученика</a>
-                    <a :href="demoUrl" @click="closeMobileMenu"><span>05</span>Демо</a>
+                    <a :href="legalUrl" @click="closeMobileMenu"><span>05</span>Правовая информация</a>
                 </nav>
             </div>
         </header>
@@ -60,55 +60,54 @@
                             <span class="hero__title-signature"><i>в один</i><b>клик</b></span>
                         </h1>
                         <p class="hero__lead">
-                            Все для учебы и обучения — в одном рабочем пространстве.
+                            Ведите расписание, выдавайте задания и отмечайте полученные оплаты в одном месте.
                         </p>
                         <p class="hero__annotation" aria-hidden="true">прямой путь от первого урока до результата</p>
                         <div class="hero__actions">
-                            <a class="button button--accent" :href="appUrl">
-                                Начать работу
+                            <a class="button button--accent" :href="registrationUrl">
+                                Бесплатная регистрация
                                 <IconArrowRight :size="18" />
                             </a>
-                            <a class="button button--ghost" :href="demoUrl">
-                                Открыть демо
-                                <IconPlay :size="17" />
+                            <a class="button button--ghost" href="#possibilities">
+                                Возможности
+                                <IconArrowDown :size="17" />
                             </a>
                         </div>
                         <ul class="hero__proof" aria-label="Ключевые преимущества">
-                            <li><span class="trust-pin" aria-hidden="true"></span> Быстрый старт</li>
-                            <li><span class="trust-pin" aria-hidden="true"></span> Личное рабочее пространство</li>
-                            <li><span class="trust-pin" aria-hidden="true"></span> Всё связано между собой</li>
+                            <li><span class="trust-pin" aria-hidden="true"></span> Преподавателям от 18 лет</li>
+                            <li><span class="trust-pin" aria-hidden="true"></span> Ученикам с 14 лет по приглашению</li>
+                            <li><span class="trust-pin" aria-hidden="true"></span> Для компьютера</li>
                         </ul>
                     </div>
 
                     <div class="hero__visual">
-                        <div class="workshop-sticker workshop-sticker--lesson" aria-hidden="true">версия<br><b>0.1.0</b></div>
+                        <div class="workshop-sticker workshop-sticker--lesson" aria-hidden="true">первый<br><b>урок</b></div>
                         
                         <div class="workshop-pencil" aria-hidden="true"></div>
                         <article class="demo-gateway">
                             <span class="demo-gateway__drop demo-gateway__drop--one"></span>
                             <span class="demo-gateway__drop demo-gateway__drop--two"></span>
-                            <header><span>Демо-пространство</span></header>
+                            <header><span>С чего начать</span></header>
                             <div class="demo-gateway__body">
-                                <div class="demo-gateway__brand" aria-label="Klick demo">
+                                <div class="demo-gateway__brand" aria-label="Klick">
                                     <BrandMark />
-                                    <span aria-hidden="true">demo</span>
+                                    <span aria-hidden="true">Klick</span>
                                 </div>
-                                <span class="demo-gateway__label">Можно нажимать всё</span>
-                                <h2>Платформа Klick,<br>но уже с готовыми данными.</h2>
-                                <p>Все инструменты платформы настроены и заполнены тестовыми данными  — исследуйте платформу в своём темпе.</p>
+                                <span class="demo-gateway__label">Для преподавателя</span>
+                                <h2>Запланируйте<br>первое занятие</h2>
+                                <p>Зарегистрируйтесь бесплатно и подтвердите почту. Затем настройте расписание.</p>
                                 <ul>
-                                    <li><span class="trust-pin" aria-hidden="true"></span> Без регистрации</li>
-                                    <li><span class="trust-pin" aria-hidden="true"></span> Без настройки</li>
-                                    <li><span class="trust-pin" aria-hidden="true"></span> Все основные сценарии</li>
+                                    <li><span class="trust-pin" aria-hidden="true"></span> Заполните профиль</li>
+                                    <li><span class="trust-pin" aria-hidden="true"></span> Добавьте ученика</li>
+                                    <li><span class="trust-pin" aria-hidden="true"></span> Выберите время урока</li>
                                 </ul>
                             </div>
                             <footer>
                                 <a
                                     class="demo-gateway__footer-link"
-                                    :href="demoUrl"
-                                    aria-label="Перейти в демо-пространство Klick"
+                                    :href="registrationUrl"
                                 >
-                                    <span>Перейти в демо-пространство Klick</span>
+                                    <span>Зарегистрироваться бесплатно</span>
                                     <span class="demo-gateway__footer-icon" aria-hidden="true">
                                         <IconArrowRight :size="18" />
                                     </span>
@@ -136,11 +135,11 @@
                 <div class="shell">
                     <div class="section-heading">
                         <div>
-                            <span class="section-kicker">Рабочий день без переключений</span>
-                            <h2>Все сервисы в одном пространстве.</h2>
+                            <span class="section-kicker">Для репетиторов</span>
+                            <h2>Инструменты для занятий</h2>
                         </div>
                         <p>
-                            Каждый модуль продолжает предыдущий. <br> Урок появляется в календаре, материалы остаются у ученика, а выполненная работа сразу ждёт проверки.
+                            Выберите раздел, чтобы посмотреть примеры расписания, заданий и материалов.
                         </p>
                     </div>
 
@@ -170,8 +169,6 @@
                 </div>
             </section>
 
-            <ValueCalculator />
-
             <section id="start" class="section-pad start-section">
                 <span class="section-watermark" aria-hidden="true">klick</span>
                 <div class="shell">
@@ -183,7 +180,7 @@
                     <ol class="start-steps">
                         <li v-for="(step,index) in startSteps" :key="step.title"><span>{{index+1}}</span><div><small>{{step.note}}</small><h3>{{step.title}}</h3><p>{{step.text}}</p></div></li>
                     </ol>
-                    <div class="trust-note"><span class="trust-pin"></span><div><b>Ваши материалы и работы учеников не становятся публичными</b><p>Klick показывает каждой пользователю только нужные ему данные. Развитие платформы остаётся прозрачным, а поддержку можно попросить прямо из рабочего пространства.</p></div><a class="button button--ghost" :href="demoUrl">Сначала открыть демо <IconPlay :size="16" /></a></div>
+                    <div class="trust-note"><span class="trust-pin"></span><div><b>Кто может зарегистрироваться</b><p>Преподаватели могут зарегистрироваться с 18 лет, ученики с 14 лет — по приглашению преподавателя. Для детей младше 14 лет регистрация пока недоступна.</p></div><a class="button button--ghost" :href="legalUrl">Правовая информация <IconArrowRight :size="16" /></a></div>
                 </div>
             </section>
 
@@ -198,11 +195,11 @@
                     <h2>Соберите преподавание<br>в одном Klick</h2>
                     <p>Начните с расписания и учеников. Остальные инструменты уже будут рядом, когда понадобятся.</p>
                     <div class="final-actions">
-                    <a class="button button--accent button--large" :href="demoUrl">
-                        Открыть демо
+                    <a class="button button--accent button--large" :href="registrationUrl">
+                        Бесплатная регистрация
                         <IconArrowRight :size="18" />
                     </a>
-                    <a class="button button--ghost button--large" :href="appUrl">Начать работу</a>
+                    <a class="button button--ghost button--large" :href="loginUrl">Войти</a>
                     </div>
                 </div>
             </section>
@@ -232,10 +229,10 @@
                 </div>
 
                 <div class="site-footer__demo-card">
-                    <span>Можно начать с демо</span>
-                    <h3>Загляните внутрь Klick</h3>
-                    <p>Основные сценарии уже заполнены мок-данными — можно спокойно всё посмотреть.</p>
-                    <a :href="demoUrl">Открыть демо <IconArrowUpRight :size="17" /></a>
+                    <span>Бесплатная регистрация</span>
+                    <h3>Начните с расписания</h3>
+                    <p>Зарегистрируйтесь с компьютера и подтвердите адрес электронной почты.</p>
+                    <a :href="registrationUrl">Зарегистрироваться бесплатно <IconArrowUpRight :size="17" /></a>
                 </div>
             </div>
             <div class="shell site-footer__bottom">
@@ -259,7 +256,6 @@
         Layers3 as IconLayers3,
         MessageSquareText as IconMessageSquareText,
         Menu as IconMenu,
-        Play as IconPlay,
         Video as IconVideo,
         Presentation as IconPresentation,
         ShieldCheck as IconShieldCheck,
@@ -278,9 +274,10 @@
     import IntegrationTangle from '~/components/IntegrationTangle.vue';
     import LessonJourney from '~/components/LessonJourney.vue';
     import RoleWorkspace from '~/components/RoleWorkspace.vue';
-    import ValueCalculator from '~/components/ValueCalculator.vue';
 
-    const { appUrl, demoUrl } = useRuntimeConfig().public;
+    const { appUrl } = useRuntimeConfig().public;
+    const registrationUrl = new URL('/auth/sign', appUrl).toString();
+    const loginUrl = new URL('/auth/sign?mode=login', appUrl).toString();
     const legalUrl = new URL('/legal', appUrl).toString();
     const currentYear = new Date().getFullYear();
     const isScrolled = ref(false);
@@ -305,16 +302,16 @@
 
     const principles = [
         { title : 'Понятно с первого дня', text : 'Знакомые сценарии и спокойный интерфейс без перегруженных панелей.', icon : IconWandSparkles },
-        { title : 'Связано по смыслу', text : 'Данные ученика продолжают путь из календаря в задания, план и оплаты.', icon : IconLayers3 },
-        { title : 'Контекст следует за вами', text : 'После возврата сохраняются фильтры, открытые панели и место, где вы работали.', icon : IconPresentation },
-        { title : 'Действия находятся рядом', text : 'Перенос, проверка, материал или оплата доступны там, где возникла задача.', icon : IconCalendarDays },
+        { title : 'Профиль ученика', text : 'В профиле ученика собраны занятия, задания и история оплат.', icon : IconLayers3 },
+        { title : 'Расписание под рукой', text : 'В календаре можно посмотреть ближайшие уроки и выбрать время для нового занятия.', icon : IconPresentation },
+        { title : 'Обратная связь', text : 'Проверяйте работы учеников и оставляйте комментарии к заданиям.', icon : IconCalendarDays },
         { title : 'Разные роли — общий процесс', text : 'Преподаватель управляет, а ученик видит ясный маршрут и следующий шаг.', icon : IconShieldCheck },
         { title : 'Можно начинать постепенно', text : 'Сначала расписание и ученики, затем остальные инструменты по необходимости.', icon : IconBookOpen }
     ];
 
     const startSteps = [
-        { note : '10 минут', title : 'Создайте профиль', text : 'Добавьте предметы, условия занятий и доступное время.' },
+        { note : 'после регистрации', title : 'Создайте профиль', text : 'Добавьте предметы, условия занятий и доступное время.' },
         { note : 'без сложного импорта', title : 'Добавьте учеников', text : 'Соберите ближайшее расписание и основной учебный контекст.' },
-        { note : 'в своём темпе', title : 'Подключайте инструменты', text : 'Задания, планы, материалы и оплаты появятся тогда, когда понадобятся.' }
+        { note : 'в своём темпе', title : 'Подключайте инструменты', text : 'Выберите, с чего начать — с заданий, материалов или учёта оплат.' }
     ];
 </script>

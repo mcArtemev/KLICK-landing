@@ -18,12 +18,12 @@ export default defineNuxtConfig({
                 { name : 'theme-color', content : '#fafaf8' },
                 {
                     name    : 'description',
-                    content : 'Klick — единое рабочее пространство для репетиторов и онлайн-преподавателей: расписание, ученики, задания, тесты, материалы и оплаты.'
+                    content : 'Klick — единое рабочее пространство для репетиторов и онлайн-преподавателей: расписание, ученики, задания, тесты, материалы и учёт оплат.'
                 },
                 { property : 'og:title', content : 'Klick — преподавание в один клик' },
                 {
                     property : 'og:description',
-                    content  : 'Расписание, ученики, задания, учебные планы, материалы и оплаты — в одном рабочем пространстве.'
+                    content  : 'Расписание, ученики, задания, учебные планы, материалы и учёт оплат — в одном рабочем пространстве.'
                 },
                 { property : 'og:type', content : 'website' }
             ],
@@ -32,10 +32,7 @@ export default defineNuxtConfig({
     },
     runtimeConfig : {
         public : {
-            appUrl,
-            demoUrl : process.env.NUXT_PUBLIC_DEMO_URL
-                || process.env.VITE_DEMO_URL
-                || `${appUrl}${appUrl.includes('?') ? '&' : '?'}demo=true`
+            appUrl
         }
     },
     typescript : {
